@@ -15,3 +15,8 @@ CREATE DATABASE [db-name];
 # Quit current terminal session
 sudo service postgresql start
 ```
+
+- Then use pip to install driver (remember to switch to `venv`)
+```
+pip install psycopg2-binary
+```
