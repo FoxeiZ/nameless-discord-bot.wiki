@@ -32,4 +32,7 @@
 
 - If my memory serves, you should be able to run the `main.py` file now!.
 
+# 3. Further readings
 
+- [How to host on a VPS?]()
+- [Can I add my own cog]()
