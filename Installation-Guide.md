@@ -9,7 +9,7 @@
 # 2. How to self-host your own bot
 
 - Fetch the code of the bot.
-    - `git`: `git clone https://github.com/nameless-on-discord/nameless.git`
+    - `git` (recommended): `git clone https://github.com/nameless-on-discord/nameless.git`
     - `nameless-scripts` (**REWRITNG**): Just do what is shown on the *screen*, modify to your likings.
 
 - Head to the directory where `main.py` is located. Usually you only need to go one level deep.
@@ -48,3 +48,4 @@
 - [How to host on a VPS?]()
 - [Can I add my own commands]()
 - [Maintainance guides]()
+- [Troubleshooting]()
