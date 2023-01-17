@@ -1,1 +1,1 @@
-Probably you are here for [`Installation Guide`]() right?
+Probably you are here for [`Installation Guide`](https://github.com/nameless-on-discord/nameless/wiki/Installation-Guide) right?
