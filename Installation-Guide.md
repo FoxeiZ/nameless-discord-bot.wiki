@@ -31,13 +31,13 @@
 
 - You should see a `NamelessConfig_example.py`, first rename to `NamelessConfig.py` then open it, provide values as needed, like bot's token in `TOKEN`
 
-    > ℹ️ If you are clueless, head to [`Deep inside NamelessConfig.py`](https://github.com/nameless-on-discord/nameless/wiki/Deep-inside-NamelessConfig.py) page.
+    > ℹ️ Please read the instructions provided in the file **carefully**!
 
     > ℹ️ Why no `.json` file? Because JSON is made for data visualization, not for stuffs like configuration. And we somehow like [`dwm`'s configuration design style](https://wiki.archlinux.org/title/dwm#Configuration).
 
 - If my memory serves, you should be able to run the `main.py` file now: `python -m main -OO`
 
-    > ℹ️ If you are using `Visual Studio Code` or Jetbrains IDEs like `Pycharm`: We did provide a configuration in there, use it!
+    > ℹ️ If you are using `Visual Studio Code` or Jetbrains IDEs like `PyCharm`: We did provide a configuration in there, use it!
 
     > ℹ️ The `-OO` flag serves as an optimization flags, you can see more about it [here](https://stackoverflow.com/questions/2830358/what-are-the-implications-of-running-python-with-the-optimize-flag). The memory used by the bot dropped from `~50MB` to `~4MB` by using that and we observed no malfuntions!
 
