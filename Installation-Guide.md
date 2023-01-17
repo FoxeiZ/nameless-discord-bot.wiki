@@ -1,7 +1,6 @@
 # 1. Prequisites
 
 - [`git`](https://git-scm.com/downloads) **is preferred to fetch the code.**
-    - Or you can head to our [`nameless-scripts`](https://github.com/nameless-on-discord/nameless-scripts) repo.
 - [`python`](https://www.python.org/downloads/) at minimum version `3.10`.
 - An internet connection.
 - A machine that *just works*.
@@ -10,13 +9,13 @@
 
 - Fetch the code of the bot.
     - `git` (recommended): `git clone https://github.com/nameless-on-discord/nameless.git`
-    - `nameless-scripts` (**REWRITNG**): Just do what is shown on the *screen*, modify to your likings.
+    - Or you can: `View Code` (the green button) --> `Download Zip` --> extract it.
 
-- Head to the directory where `main.py` is located. Usually you only need to go one level deep.
+- Head to the directory where `main.py` is located. Usually you only need to go one (or two) level deep.
 
 - Open the terminal at **that** location - Windows: type `cmd` at the "directory part" of Explorer - Linux-based: refer to the DE/WM manual.
 
-    > ℹ️ Let me take a *wild* guess: Most of people use Ubuntu, so by default it is bound to `Ctrl+Alt+T` keybinding!
+    > ℹ️ Let me take a *wild* guess: Most people use Ubuntu, so by default it is bound to `Ctrl+Alt+T` keybinding!
 
 
 - Create a virtual environment: `python -m venv venv` and activate it:
