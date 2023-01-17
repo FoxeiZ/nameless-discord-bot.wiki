@@ -19,6 +19,7 @@
 
 
 - Create a virtual environment: `python -m venv venv` and activate it:
+
     - Linux-based: `source venv/bin/activate`
     - Windows: Run `.bat` or `.ps1` file on `cmd`
 
