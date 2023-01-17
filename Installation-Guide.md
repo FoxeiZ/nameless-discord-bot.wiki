@@ -45,7 +45,6 @@
 
 # 3. Further readings
 
-- [How to host on a VPS?]()
 - [Can I add my own commands]()
 - [Maintainance guides]()
 - [Troubleshooting]()
