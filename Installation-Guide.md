@@ -46,4 +46,4 @@
 
 - [Can I add my own commands]()
 - [Maintainance guides]()
-- [Troubleshooting]()
+- [Troubleshooting](https://github.com/nameless-on-discord/nameless/wiki/Troubleshooting)
