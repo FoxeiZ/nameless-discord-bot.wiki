@@ -17,4 +17,4 @@ bot.clear_commands()
 await bot.sync()
 ```
 
-or else, set `GUILDS` (v2) or `GUILD_IDs` (v1) to `[]` in `NamelessConfig.py`
+or else, set `GUILDS` (v2) or `GUILD_IDs` (v1) to `[]` in `NamelessConfig.py` and never change it again!!!!!
