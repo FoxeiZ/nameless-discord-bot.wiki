@@ -4,7 +4,7 @@ Nameless*:tm: is a source-code-based bot, so the entire code is yours!
 
 To create a set of commands (which we will refer as [`Cog`](https://discordpy.readthedocs.io/en/stable/ext/commands/cogs.html#) by then), simply create a Python file with name ended with `Cog`, *of course with extension `.py`* - for example: `HelloWorld.py`.
 
-# Code
+# Template code
 
 You can use this as your starting point!
 
