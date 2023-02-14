@@ -41,4 +41,4 @@ COGS = [
 
 # Known issues
 
-- Command duplication - your command appears twice when using it as a slash command: read this!
+- Command duplication - your command appears twice when using it as a slash command: [read this!](https://github.com/nameless-on-discord/nameless/wiki/Troubleshooting#there-is-two-same-command-in-the-slash-command-selection)
