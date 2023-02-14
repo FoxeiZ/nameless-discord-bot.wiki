@@ -46,5 +46,5 @@
 # 3. Further readings
 
 - [Can I add my own commands?](https://github.com/nameless-on-discord/nameless/wiki/Can-I-add-my-own-commands%3F)
-- [Maintainance guides]()
+- [Maintenance guides](https://github.com/nameless-on-discord/nameless/wiki/Maintenance-Guide)
 - [Troubleshooting](https://github.com/nameless-on-discord/nameless/wiki/Troubleshooting)
