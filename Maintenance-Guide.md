@@ -10,4 +10,4 @@ We advise you to upgrade the dependencies daily using the command:
 python -m pip install --upgrade -r requirements_core.txt
 ```
 
-> :warning: Sometimes we may ask you to do some *manual interventions*, such as [pinning a package version.](https://discuss.python.org/t/how-to-pin-a-package-to-a-specific-major-version-or-lower/17077)
+> :warning: Sometimes we may ask you to do some *manual interventions*, such as [pinning a package version](https://discuss.python.org/t/how-to-pin-a-package-to-a-specific-major-version-or-lower/17077). Not too often because we mostly asks you to download the new code yourself!
