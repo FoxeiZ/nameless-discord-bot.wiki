@@ -4,6 +4,7 @@
 - [`python`](https://www.python.org/downloads/) at minimum version `3.10`.
 - An internet connection.
 - A machine that *just works*.
+- A Discord bot user.
 
 # 2. How to self-host your own bot
 
