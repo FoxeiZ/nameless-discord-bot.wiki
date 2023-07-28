@@ -13,4 +13,4 @@ Since the bot is released with rolling-release model in mind (see: [Arch Linux](
 
 # Manual intervention
 
-I don't know. /shrugs
+Of course, there will changes that need your manual intervention. In that case, you should consume the [Manual Interventions](https://github.com/nameless-on-discord/nameless/wiki/Manual-Interventions) article for the steps.
