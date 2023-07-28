@@ -1,15 +1,16 @@
-# Version 1 (v1) - Deprecated
+Since the bot is released with rolling-release model in mind (see: [Arch Linux](https://wiki.archlinux.org/title/Arch_Linux#Modernity)), so it is advisable to update the bot frequently.
 
-We planned to drop support for this version because of *code smells :poop:*, so if you are using this version, migrate to [Version 2](#version-2-v2---active) (v2) as soon as possible!
+# Fetch the new code
 
-# Version 2 (v2) - Active
+- `git` way: `git pull`
+- No `git`? You can [download the code](https://github.com/nameless-on-discord/nameless/archive/refs/heads/main.zip) yourself, then patch what you need!
 
-We advise you to upgrade the dependencies daily using the command:
+# Update dependencies
 
-```sh
-python -m pip install --upgrade -r requirements_core.txt
-```
+> You should do this in a virtual environment!
 
-> :warning: Sometimes we may ask you to do some *manual interventions*, such as [pinning a package version](https://discuss.python.org/t/how-to-pin-a-package-to-a-specific-major-version-or-lower/17077). Not too often because we mostly asks you to download the new code yourself!
+`python -m pip install --upgrade -r requirements_core.txt`
 
-Then, download new code like you first installed nameless, then patch it.
+# Manual intervention
+
+I don't know. /shrugs
