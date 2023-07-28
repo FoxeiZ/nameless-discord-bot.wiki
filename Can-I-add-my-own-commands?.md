@@ -2,9 +2,11 @@ Absolutely yes!
 
 Nameless*:tm: is a source-code-based bot, so the entire code is yours!
 
+# Method 1: Create your own `Cog` file
+
 To create a set of commands (which we will refer as [`Cog`](https://discordpy.readthedocs.io/en/stable/ext/commands/cogs.html#) by then), simply create a Python file with name ended with `Cog`, *of course with extension `.py`* - for example: `HelloWorldCog.py` then put it in the `cogs` directory.
 
-# Template code
+## Template code
 
 You can use this as your starting point!
 
@@ -31,7 +33,17 @@ async def teardown(bot: Nameless):
     logging.warning("Cog of %s removed!", __name__)
 ```
 
-# Add to the main load
+# Method 2: Use provided script
+
+> The script is located here: [`tools/gen-cog.py`](https://github.com/nameless-on-discord/nameless/blob/main/tools/gen-cog.py)
+
+```
+python tools/gen-cog.py [your-cog-name-without-Cog]
+```
+
+example: `python tools/gen-cog.py Maimai`
+
+# Add to the main config
 
 ```python
 COGS = [
