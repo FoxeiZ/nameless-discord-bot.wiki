@@ -12,4 +12,4 @@ alembic upgrade head
 
 - How to fix:
     - We provided `refresh_command_list` command to *hopefully* restart your command configuration.
-    - Set `GUILDS` (v2) or `GUILD_IDs` (v1) to `[<guild_id_1>, <guild_id_2>]` in `NamelessConfig.py` and **never change it again**!!!!!
+    - Set `GUILDS` to `[<guild_id_1>, <guild_id_2>, ...]` in `NamelessConfig.py` and **never change it again**!!!!!
