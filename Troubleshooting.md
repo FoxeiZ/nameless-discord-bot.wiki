@@ -1,10 +1,10 @@
 # `Target database is not up to date` in the console
 
-- This is mostly from the database upgrade (new fields, removals, etc.) that let the current database *outdated*. To fix that, please run inside the `venv`.
+- This is mostly from the database upgrade (new fields, removals, etc.) that let the current database *outdated*. 
 
-```
-alembic upgrade head
-```
+  ```cmd
+  alembic upgrade head
+  ```
 
 # There is two same command in the slash command selection
 
