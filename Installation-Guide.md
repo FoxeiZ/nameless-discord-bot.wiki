@@ -13,22 +13,25 @@
     git clone https://github.com/team-nameless/nameless-discord-bot
     ```
 
-- Head to the directory where `main.py` is located. Usually you only need to go one (or two) level deep.
+- Head to the directory where `bootstrapper.py` is located.
+> [!TIP]
+> We provided a bare minimum to setup logging and run, but you can edit to your favor!
 
 - Open the terminal and create a virtual environment directory.
-    > ℹ️ It is advisable to create a virtual environment to not pollute global packages.
 
     ```cmd
-    python -m venv venv
+    python -m venv .venv
     ```
 
     and activate it:
 
-    - Linux/Unix: `source venv/bin/activate`
+    - Linux/Unix: `source .venv/bin/activate`
     - Windows: `.\venv\Scripts\Activate.ps1` or `.\venv\Scripts\activate.bat`
 
     at this point you should see `(venv)` at the start of your command prompts.
 
+> [!NOTE]
+> You can use the global Python environment, but it is ***not recommended*** to do so.
 
 - Install packages needed to run the bot: `python install -U -r requirements_core.txt`
 
@@ -39,10 +42,7 @@
     > ℹ️ Please read the instructions provided in the file **carefully**!
 
 
-- If my memory serves, you should be able to run the `main.py` file now: `python -m main -O`
-
-    > ℹ️ The `-O` flag serves as an optimization flags, you can see more about it [here](https://stackoverflow.com/questions/2830358/what-are-the-implications-of-running-python-with-the-optimize-flag). The memory used by the bot dropped from `~50MB` to `~4MB` by using that and we observed no malfuntions!
-
+- You should be able to run the `bootstrapper.py` file now: `python bootstrapper.py`
 
 # 3. Further readings
 
