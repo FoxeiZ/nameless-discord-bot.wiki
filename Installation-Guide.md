@@ -12,10 +12,6 @@
     ```cmd
     git clone https://github.com/team-nameless/nameless-discord-bot
     ```
-  or if you do not care about development:
-    ```cmd
-    git clone https://github.com/team-nameless/nameless-discord-bot --depth 1
-    ```
 
 - Head to the directory where `main.py` is located. Usually you only need to go one (or two) level deep.
 
@@ -42,7 +38,6 @@
 
     > ℹ️ Please read the instructions provided in the file **carefully**!
 
-    > ℹ️ Why no `.json` file? Because JSON is made for data visualization, not for stuffs like configuration. And we somehow like [`dwm`'s configuration design style](https://wiki.archlinux.org/title/dwm#Configuration).
 
 - If my memory serves, you should be able to run the `main.py` file now: `python -m main -O`
 
